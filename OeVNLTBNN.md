@@ -19,3 +19,6 @@ $$
 	{\nu_t^* = -\frac{1}{2}\frac{a:S}{||S||\,||S||}}
 \end{equation}
 $$
+
+## References
+[Deep structured neural networks for turbulence closure modeling ](https://pubs.aip.org/aip/pof/article-abstract/34/3/035110/2845436/Deep-structured-neural-networks-for-turbulence?redirectedFrom=PDF)
