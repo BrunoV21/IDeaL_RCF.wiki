@@ -1,4 +1,4 @@
-Welcome to the (still under construction) IDeaL_RCF wiki!
+Welcome to the (*still under construction*) IDeaL_RCF wiki!
 
 ## Contents
 * [TBNN](https://github.com/BrunoV21/IDeaL_RCF/wiki/TBNN)
