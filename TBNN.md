@@ -12,7 +12,7 @@ A key milestone in this area of research is the Tensor Based Neural Network (TBN
 
 The TBNN architecture shown above embeds rotational invariance as the predicted tensor lies on a basis of isotropic tensors. The term rotational invariance means that the physical interactions of the flow are not dependent on the orientation of the coordinate frame. As the goal will be to predict the full anisotropy tensor and not just its eigenvalues, it is necessary to construct an integrity basis for the input tensors. The key behind building that basis is considering that when the coordinate frame is rotated, the anisotropy tensor should be rotated by the same angle, thus ensuring Galilean invariance.
 
-References:
+## References
 [Reynolds Averaged Turbulence Modeling using Deep Neural
 Networks with Embedded Invariance](https://www.osti.gov/servlets/purl/1333570)
 
