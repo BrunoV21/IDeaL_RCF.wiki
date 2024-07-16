@@ -1,0 +1,1 @@
+![TBNN architecture](https://github.com/BrunoV21/IDeaL_RCF/blob/main/docs/TBNN/TBNN_arch.png)
