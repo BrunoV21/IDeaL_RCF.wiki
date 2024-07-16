@@ -1,0 +1,1 @@
+[SSTBNNZ](https://github.com/BrunoV21/IDeaL_RCF/blob/main/docs/SSTBNNZ/MIxerFluxo.png)
