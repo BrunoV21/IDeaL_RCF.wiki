@@ -1,0 +1,1 @@
+![MixerBlock](https://github.com/BrunoV21/IDeaL_RCF/blob/main/docs/MixerBlock/MixerBlock.png)
